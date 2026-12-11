@@ -53,7 +53,7 @@ I do and contribute to a lot of stuff so here is where you can see some of the s
     <tr>
       <td align="center"><b>October 6th</b></td>
       <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/networking-ai-inference-model-serving-hero.max-2500x2500.png" width="180" /></td>
-      <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/experimenting-with-tpus-gke-managed-dranet-and-multi-cluster-inference-gateway"><b>Networking for AI inference model serving - GKE only and for all other backends</b></a></td>
+      <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/networking-for-ai-inference-model-serving-gke-only-and-for-all-other-backends"><b>Networking for AI inference model serving - GKE only and for all other backends</b></a></td>
     </tr>
     <tr>
       <td align="center"><b>September 24</b></td>
