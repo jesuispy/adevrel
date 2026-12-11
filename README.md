@@ -46,6 +46,21 @@ I do and contribute to a lot of stuff so here is where you can see some of the s
   </thead>
   <tbody>
 <tr>
+      <td align="center"><b>November 10th</b></td>
+      <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/clusternetworkpolicy-hero_TEG7Wrh.max-2500x2500.png" width="180" /></td>
+      <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/experimenting-with-clusternetworkpolicy-in-gke"><b>Experimenting with ClusterNetworkPolicy in GKE</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>October 6th</b></td>
+      <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/networking-ai-inference-model-serving-hero.max-2500x2500.png" width="180" /></td>
+      <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/experimenting-with-tpus-gke-managed-dranet-and-multi-cluster-inference-gateway"><b>Networking for AI inference model serving - GKE only and for all other backends</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>September 24</b></td>
+      <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/how-google-cloud-networking-supports-your-.max-1400x1400.jpg" width="180" /></td>
+      <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/how-google-cloud-networking-supports-your-fluid-compute-choices-for-ai-workloads"><b>How Google Cloud Networking Supports Your Fluid Compute Choices for AI Workloads</b></a></td>
+    </tr>
+<tr>
       <td align="center"><b>July 8th</b></td>
       <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/0-hero_pfrvm6j.max-2500x2500.png" width="180" /></td>
       <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/autopilot-clusters-with-gke-managed-dranet-gpus-and-tpus"><b>Autopilot Clusters with GKE managed DRANET: GPUs and TPUs</b></a></td>
@@ -76,6 +91,16 @@ I do and contribute to a lot of stuff so here is where you can see some of the s
 ### <img src="https://www.iconpacks.net/icons/2/free-youtube-logo-icon-2431-thumb.png" width="30"/> <span style="color:#4285F4;">YouTube Videos</span>
 
 <table>
+<tr>
+<td width="50%" align="center">
+  <b>
+How to use ClusterNetworkPolicy in GKE to secure network access across your cluster </b><br>
+  <a href="https://www.youtube.com/watch?v=pnP8bOq4AOw" target="_blank">
+    <img src="https://img.youtube.com/vi/pnP8bOq4AOw/maxresdefault.jpg" width="100%" alt="Play Video" />
+  </a>
+</td>
+
+</tr>
 <tr>
 <td width="50%" align="center">
   <b>Network Security Integration with Check Point - Demo </b><br>
