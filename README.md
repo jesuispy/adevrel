@@ -56,17 +56,17 @@ I do and contribute to a lot of stuff so here is where you can see some of the s
       <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/networking-for-ai-inference-model-serving-gke-only-and-for-all-other-backends"><b>Networking for AI inference model serving - GKE only and for all other backends</b></a></td>
     </tr>
     <tr>
-      <td align="center"><b>September 24</b></td>
+      <td align="center"><b>September 24th</b></td>
       <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/how-google-cloud-networking-supports-your-.max-1400x1400.jpg" width="180" /></td>
       <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/how-google-cloud-networking-supports-your-fluid-compute-choices-for-ai-workloads"><b>How Google Cloud Networking Supports Your Fluid Compute Choices for AI Workloads</b></a></td>
     </tr>
 <tr>
-      <td align="center"><b>July 8th</b></td>
+      <td align="center"><b>July 9th</b></td>
       <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/0-hero_pfrvm6j.max-2500x2500.png" width="180" /></td>
       <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/autopilot-clusters-with-gke-managed-dranet-gpus-and-tpus"><b>Autopilot Clusters with GKE managed DRANET: GPUs and TPUs</b></a></td>
     </tr>
     <tr>
-      <td align="center"><b>March 2nd</b></td>
+      <td align="center"><b>June 2nd</b></td>
       <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/0-hero-dra.max-2500x2500.png" width="180" /></td>
       <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/experimenting-with-tpus-gke-managed-dranet-and-multi-cluster-inference-gateway"><b>Experimenting with TPUs, GKE Managed DRANET, and Multi-cluster Inference Gateway</b></a></td>
     </tr>
@@ -77,7 +77,7 @@ I do and contribute to a lot of stuff so here is where you can see some of the s
       <td><a href="https://cloud.google.com/blog/topics/developers-practitioners/experimenting-with-gpus-gke-managed-dranet-and-inference-gateway-ai-deployment?e=48754805"><b>Experimenting with GPUs: GKE managed DRANET and Inference Gateway AI Deployment</b></a></td>
     </tr>
     <tr>
-      <td align="center"><b>March 2nd</b></td>
+      <td align="center"><b>March 3rd</b></td>
       <td><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/0-rag-hero.max-2500x2500.png" width="180" /></td>
       <td><a href="https://cloud.google.com/blog/products/networking/design-private-connectivity-for-rag-ai-apps?e=48754805"><b>Designing private network connectivity for RAG-capable gen AI apps</b></a></td>
     </tr>
@@ -134,6 +134,26 @@ How to use ClusterNetworkPolicy in GKE to secure network access across your clus
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td align="center"><b>December</b></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/gke-ipv6-only-ai-workload/img/cda43929dd98dd46.png" width="120" alt="Google Cloud" /></td>
+      <td><a href="https://codelabs.developers.google.com/codelabs/gke-ipv6-only-ai-workload" target="_blank"><b>Run AI Agentic workloads on an IPv6-only GKE Cluster (Agents, TPUs, DRANET)</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>December</b></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/antigravity-cli-vm-psc/img/8d369ad0abf02703.png" width="120" alt="Google Cloud" /></td>
+      <td><a href="https://codelabs.developers.google.com/codelabs/antigravity-cli-vm-psc" target="_blank"><b>Regional Private Service Connect and Packet Analysis with Antigravity CLI</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>November</b></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/agent-gateway-for-gke/img/247e35f3fd9abf40.png" width="120" alt="Google Cloud" /></td>
+      <td><a href="https://codelabs.developers.google.com/codelabs/agent-gateway-for-gke" target="_blank"><b>Agent Gateway for Google Kubernetes Engine (GKE) Governance featuring Agents and LLMs</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>October</b></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/inference-gke-clusternetworkpolicy/img/86aad707a9ad76b0.png" width="120" alt="Google Cloud" /></td>
+      <td><a href="https://codelabs.developers.google.com/codelabs/inference-gke-clusternetworkpolicy" target="_blank"><b>Secure Workloads with GKE ClusterNetworkPolicy - AI Inference example (Gemma, TPU)</b></a></td>
+    </tr>
  <tr>
       <td align="center"><b>August</b></td>
       <td><img src="https://d2yds90mtvelsl.cloudfront.net/optimized/4X/3/5/c/35cc5bb8b9b299b53c8b9ef990d272692c7297b6_2_1380x770.jpeg" width="120" alt="Google Cloud" /></td>
@@ -141,10 +161,19 @@ How to use ClusterNetworkPolicy in GKE to secure network access across your clus
   </tr> 
   <tr>
       <td align="center"><b>July</b></td>
-      <td><img src="https://codelabs.developers.google.com/static/codelabs/oss-kubernetes-tpus-dranet-gemma/img/b2f744fcb0c9b4df_1920.jpeg?authuser=86" width="120" alt="Google Cloud" /></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/oss-kubernetes-tpus-dranet-gemma/img/b2f744fcb0c9b4df_1920.jpeg" width="120" alt="Google Cloud" /></td>
       <td><a href="https://codelabs.developers.google.com/codelabs/oss-kubernetes-tpus-dranet-gemma" target="_blank"><b>OSS Kubernetes on GCE with TPUs, DRA for TPU, DRANET (OSS) and Gemma 4</b></a></td>
   </tr> 
-
+    <tr>
+      <td align="center"><b>June</b></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/gke-autopilot-tpus-dranet-gemma/img/d38a898255a06e25.png" width="120" alt="Google Cloud" /></td>
+      <td><a href="https://codelabs.developers.google.com/codelabs/gke-autopilot-tpus-dranet-gemma" target="_blank"><b>GKE Autopilot clusters with TPUs, GKE managed DRANET and Gemma 4</b></a></td>
+    </tr>
+    <tr>
+      <td align="center"><b>May</b></td>
+      <td><img src="https://codelabs.developers.google.com/static/codelabs/terraform-gemini-cli-gce-psc/img/8b7f6e48b615e266.png" width="120" alt="Google Cloud" /></td>
+      <td><a href="https://codelabs.developers.google.com/codelabs/terraform-gemini-cli-gce-psc" target="_blank"><b>Antigravity CLI on GCE with a Private Service Connect endpoint (Updated)</b></a></td>
+    </tr>
 
    <tr>
       <td align="center"><b>March</b></td>
@@ -152,12 +181,12 @@ How to use ClusterNetworkPolicy in GKE to secure network access across your clus
       <td><a href="https://codelabs.developers.google.com/codelabs/gke-inference-gateway-multi-cluster-tpus-dranet" target="_blank"><b>Build multi-cluster GKE Inference Gateway, with TPUs, Cloud Storage FUSE and managed DRANET</b></a></td>
   </tr> 
   <tr>
-      <td align="center"><b>March</b></t"d>
+      <td align="center"><b>March</b></td>
       <td><img src="https://codelabs.developers.google.com/static/codelabs/anthropic-on-vertexai-psc/img/c8f37e193349bfd6_1920.png" width="120" alt="Google Cloud" /></td>
       <td><a href="https://google.smh.re/5I5U" target="_blank"><b>Anthropic Claude Opus 4.6 & Gemini 3.1 on Vertex AI with python sdk via Private Service Connect endpoint</b></a></td>
   </tr> 
 <tr>
-      <td align="center"><b>Feburary</b></td>
+      <td align="center"><b>February</b></td>
       <td><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/GCP-1.png" width="120" alt="Google Cloud" /></td>
       <td><a href="https://codelabs.developers.google.com/codelabs/nodelocal-dns-cache-gke" target="_blank"><b>Explore GKE NodeLocal DNSCache</b></a></td>
   </tr> 
@@ -199,7 +228,7 @@ How to use ClusterNetworkPolicy in GKE to secure network access across your clus
       </td>
     </tr>
   <tr>
-      <td width="220"><img src="https://docs.cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-ncc-nva-design.svg" alt="ace" width="200" /></td>
+      <td width="220"><img src="https://docs.cloud.google.com/static/architecture/images/multi-agent-private-networking-patterns-a2a-connectivity.svg" alt="ace" width="200" /></td>
       <td>
         <h4>Agentic AI</h4>
         <ul>
@@ -214,15 +243,28 @@ How to use ClusterNetworkPolicy in GKE to secure network access across your clus
 
 ### <img src="https://cdn-icons-png.flaticon.com/512/5968/5968906.png" width="30"/> <span style="color:#0F9D58;">Medium Publication Blog 2026</span>
 
+* [Getting Started with GKE ClusterNetworkPolicy: From Concepts to Hands-On Implementation](https://medium.com/p/9eade9ce7617)
 * [OSS — Kubernetes on GCE , DRA Driver for NVIDIA GPUs, DRANET (OSS) and NCCL test — AI Infra](https://medium.com/p/04946fbff6d4)
 * [Bootstrapping OSS Kubernetes on GCE with TPU6 and Open-Source DRANET with Gemma 4 LLM](https://medium.com/p/31d1bdd89cc6)
 * [Kubernetes networking 101 on GKE: Quick Reference Guide](https://medium.com/p/27f0de84039e)
 * [Deploying NVIDIA Nemotron-3 Ultra 550B, with B200 GPUs, vLLM on Google Kubernetes Engine — Football edition](https://medium.com/p/921caef71fa3)
 * [10+ DevOps & SRE resources everyone should check out in the AI age — 2026](https://medium.com/p/a110725521b6)
+* [Part II: Use GKE managed DRANET with TPUs and autopilot cluster](https://medium.com/p/afce2867b25c)
+* [Part I: Use GKE managed DRANET with GPUs and autopilot cluster](https://medium.com/p/c7ea13be10f8)
 * [Part I : GKE Managed DRANET with TPUs](https://medium.com/p/ece22b31e4d9)
 * [Part 2 — Exploring DRANET on GKE with B200 GPUs exposed via Inference Gateway](https://medium.com/p/d2aad4c5c960)
 * [Part I— Exploring DRANET on GKE with B200 GPUs and NCCL test](https://medium.com/p/c4674ec10659)
 * [Prepare for the Google Professional Cloud Network Engineer Exam — 2026+ prep sheet](https://medium.com/p/2c7bc591f3ff)
+
+<br>
+
+### <span style="color:#4285F4;">External Publications, Newsletter & GitHub (2026)</span>
+
+* [Speed and AI Governance: Bridging the Gap Between Policy and Reality (ISACA Now Blog)](https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/speed-and-ai-governance-bridging-the-gap-between-policy-and-reality)
+* [Google Cloud Networking Update (LinkedIn Monthly Newsletter)](https://www.linkedin.com/newsletters/google-cloud-networking-update-7420926785430814720)
+* [GitHub: Kubernetes Networking 101 on GKE](https://github.com/jesuispy/gke-networking-101-kubernetes)
+
+---
 
 ## 📅 2025 - Content ⬇️⬇️⬇️
 
