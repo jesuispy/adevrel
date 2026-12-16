@@ -1,5 +1,7 @@
+<a id="top"></a>
+
 <div align="center">
-  <h1><a id="top"></a>Hey, Ammett here. Checkout some of my Developer Advocate stuff</h1>
+  <h1>Hey, Ammett here. Checkout some of my Developer Advocate stuff</h1>
 
   <img src="img/devrel-1.gif" alt="hello banner" width="100%" />
 
@@ -14,31 +16,26 @@
       <img src="https://img.shields.io/badge/Twitter/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
     </a>
   </p>
-
-  <h3>Hi, I'm a Developer Advocate, specifically a Developer Relations Engineer!</h3>
-  <p>I do and contribute to a lot of stuff so here is where you can see some of the stuff in one place.</p>
-
-  <table>
-    <thead>
-      <tr>
-        <th width="840" align="center">⚡ Quick Navigation</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td width="840" align="center">
-          <a href="#2026"><b>Recent 2026 Content</b></a> &nbsp;•&nbsp;
-          <a href="#2025"><b>Jump to 2025 Content</b></a> &nbsp;•&nbsp;
-          <a href="#2024"><b>Jump to 2024 Content</b></a>
-        </td>
-      </tr>
-    </tbody>
-  </table>
 </div>
 
 ---
 
-## <a id="2026"></a>🗓️ 2026 - Content ⬇️⬇️⬇️
+### Hi, I'm a Developer Advocate, specifically a Developer Relations Engineer!
+I do and contribute to a lot of stuff so here is where you can see some of the stuff in one place.
+
+<div align="center">
+
+| ⚡ Quick Navigation |
+| :---: |
+| [**Recent 2026 Content**](#2026) &nbsp;•&nbsp; [**Jump to 2025 Content**](#2025) &nbsp;•&nbsp; [**Jump to 2024 Content**](#2024) |
+
+</div>
+
+---
+
+<a id="2026"></a>
+
+## 🗓️ 2026 - Content ⬇️⬇️⬇️
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Cloud_logo.svg" width="24" /> -- Official Google Cloud Blog Site --
 
@@ -47,7 +44,7 @@
     <tr>
       <th width="120">Date</th>
       <th width="200">Thumbnail</th>
-      <th width="520" align="left">Title &amp; Link</th>
+      <th width="680" align="left">Title &amp; Link</th>
     </tr>
   </thead>
   <tbody>
@@ -93,19 +90,19 @@
 
 <table>
   <tr>
-    <td width="280" align="center" valign="top">
+    <td width="333" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=pnP8bOq4AOw">
         <img src="https://img.youtube.com/vi/pnP8bOq4AOw/maxresdefault.jpg" width="100%" alt="Play Video" />
       </a><br />
       <a href="https://www.youtube.com/watch?v=pnP8bOq4AOw"><b>How to use ClusterNetworkPolicy in GKE to secure network access across your cluster</b></a>
     </td>
-    <td width="280" align="center" valign="top">
+    <td width="333" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=ymHZu2ujuXE">
         <img src="https://img.youtube.com/vi/ymHZu2ujuXE/maxresdefault.jpg" width="100%" alt="Play Video" />
       </a><br />
       <a href="https://www.youtube.com/watch?v=ymHZu2ujuXE"><b>Network Security Integration with Check Point - Demo</b></a>
     </td>
-    <td width="280" align="center" valign="top">
+    <td width="334" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=sOBF_Y-VSTA">
         <img src="https://img.youtube.com/vi/sOBF_Y-VSTA/maxresdefault.jpg" width="100%" alt="Play Video" />
       </a><br />
@@ -121,7 +118,7 @@
     <tr>
       <th width="120">Date</th>
       <th width="200">Thumbnail</th>
-      <th width="520" align="left">Lab Title</th>
+      <th width="680" align="left">Lab Title</th>
     </tr>
   </thead>
   <tbody>
@@ -189,8 +186,8 @@
   <tbody>
     <tr>
       <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-ncc-nva-design.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Cross-Cloud Network Architecture Center</b>
+      <td width="780">
+        <h4>Cross-Cloud Network Architecture Center</h4>
         <ul>
           <li><a href="https://docs.cloud.google.com/architecture/ccn-distributed-apps-design/ccn-ncc-nva">📖 NCC Cross-Cloud Network with NVAs and regional failover</a></li>
         </ul>
@@ -198,8 +195,8 @@
     </tr>
     <tr>
       <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/networking-for-ai-inference-architecture.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Generative AI</b>
+      <td width="780">
+        <h4>Generative AI</h4>
         <ul>
           <li><a href="https://docs.cloud.google.com/architecture/networking-for-ai-inference">📖 Networking for AI inference model serving on all backends</a></li>
         </ul>
@@ -207,7 +204,7 @@
     </tr>
     <tr>
       <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/networking-for-ai-inference-gke-architecture.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
+      <td width="780">
         <ul>
           <li><a href="https://docs.cloud.google.com/architecture/networking-for-ai-inference-gke">📖 Networking for AI inference model serving on GKE</a></li>
         </ul>
@@ -215,8 +212,8 @@
     </tr>
     <tr>
       <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/multi-agent-private-networking-patterns-a2a-connectivity.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Agentic AI</b>
+      <td width="780">
+        <h4>Agentic AI</h4>
         <ul>
           <li><a href="https://docs.cloud.google.com/architecture/multi-agent-private-networking-patterns">📖 Multi-agent private networking patterns in Google Cloud</a></li>
         </ul>
@@ -229,7 +226,7 @@
 
 <table>
   <tr>
-    <td width="420" valign="top">
+    <td width="500" valign="top">
       <ul>
         <li><a href="https://medium.com/p/9eade9ce7617">Getting Started with GKE ClusterNetworkPolicy: From Concepts to Hands-On Implementation</a></li>
         <li><a href="https://medium.com/p/04946fbff6d4">OSS — Kubernetes on GCE , DRA Driver for NVIDIA GPUs, DRANET (OSS) and NCCL test — AI Infra</a></li>
@@ -239,7 +236,7 @@
         <li><a href="https://medium.com/p/a110725521b6">10+ DevOps &amp; SRE resources everyone should check out in the AI age — 2026</a></li>
       </ul>
     </td>
-    <td width="420" valign="top">
+    <td width="500" valign="top">
       <ul>
         <li><a href="https://medium.com/p/afce2867b25c">Part II: Use GKE managed DRANET with TPUs and autopilot cluster</a></li>
         <li><a href="https://medium.com/p/c7ea13be10f8">Part I: Use GKE managed DRANET with GPUs and autopilot cluster</a></li>
@@ -256,13 +253,13 @@
 
 <table>
   <tr>
-    <td width="280" align="center" valign="top">
+    <td width="333" align="center" valign="top">
       <a href="https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/speed-and-ai-governance-bridging-the-gap-between-policy-and-reality"><b>Speed and AI Governance: Bridging the Gap Between Policy and Reality (ISACA Now Blog)</b></a>
     </td>
-    <td width="280" align="center" valign="top">
+    <td width="333" align="center" valign="top">
       <a href="https://www.linkedin.com/newsletters/google-cloud-networking-update-7420926785430814720"><b>Google Cloud Networking Update (LinkedIn Monthly Newsletter)</b></a>
     </td>
-    <td width="280" align="center" valign="top">
+    <td width="334" align="center" valign="top">
       <a href="https://github.com/jesuispy/gke-networking-101-kubernetes"><b>GitHub: Kubernetes Networking 101 on GKE</b></a>
     </td>
   </tr>
@@ -272,7 +269,9 @@
 
 ---
 
-## <a id="2025"></a>📅 2025 - Content ⬇️⬇️⬇️
+<a id="2025"></a>
+
+## 📅 2025 - Content ⬇️⬇️⬇️
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Cloud_logo.svg" width="24" /> -- Official Google Cloud Blog Site --
 
@@ -281,7 +280,7 @@
     <tr>
       <th width="120">Date</th>
       <th width="200">Thumbnail</th>
-      <th width="520" align="left">Title &amp; Link</th>
+      <th width="680" align="left">Title &amp; Link</th>
     </tr>
   </thead>
   <tbody>
@@ -322,13 +321,13 @@
 
 <table>
   <tr>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=XzGU02ycSvc">
         <img src="https://img.youtube.com/vi/XzGU02ycSvc/maxresdefault.jpg" width="100%" alt="Play Video" />
       </a><br />
       <a href="https://www.youtube.com/watch?v=XzGU02ycSvc"><b>Cross-Site Interconnect Demo</b></a>
     </td>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=s2MJ5WDk8y8">
         <img src="https://img.youtube.com/vi/s2MJ5WDk8y8/maxresdefault.jpg" width="100%" alt="Play Video" />
       </a><br />
@@ -344,7 +343,7 @@
     <tr>
       <th width="120">Date</th>
       <th width="200">Thumbnail</th>
-      <th width="520" align="left">Lab Title</th>
+      <th width="680" align="left">Lab Title</th>
     </tr>
   </thead>
   <tbody>
@@ -402,17 +401,17 @@
   <tbody>
     <tr>
       <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/private-connectivity-rag-capable-gen-ai-apps.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Generative AI with RAG</b>
+      <td width="780">
+        <h4>Generative AI with RAG</h4>
         <ul>
           <li><a href="https://docs.cloud.google.com/architecture/private-connectivity-rag-capable-gen-ai?utm_campaign=CDR_0x78e4a6e6_default_b452960864&utm_medium=external&utm_source=social">📖 Private connectivity for RAG-capable generative AI applications</a></li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td width="220" align="center"><img src="https://cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-ncc-vpn-ra-flows.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Cross-Cloud Network Architecture Center</b>
+      <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-ncc-vpn-ra-flows.svg" alt="ace" width="200" /></td>
+      <td width="780">
+        <h4>Cross-Cloud Network Architecture Center</h4>
         <ul>
           <li><a href="https://cloud.google.com/architecture/ccn-distributed-apps-design/ccn-ncc-vpn-ra">📖 Cross-Cloud Network inter-VPC connectivity using Network Connectivity Center</a></li>
         </ul>
@@ -420,7 +419,7 @@
     </tr>
     <tr>
       <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-vnp-nva-connections.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
+      <td width="780">
         <ul>
           <li><a href="https://docs.cloud.google.com/architecture/ccn-distributed-apps-design/ccn-nva-ra">📖 VPC Network Peering Cross-Cloud Network with NVAs and regional affinity</a></li>
         </ul>
@@ -433,7 +432,7 @@
 
 <table>
   <tr>
-    <td width="420" valign="top">
+    <td width="500" valign="top">
       <ul>
         <li><a href="https://medium.com/p/dc62ee4dc59c">Inference DeepSeek v3.2-Speciale— GKE, vLLM, A4 VM with B200 GPUs</a></li>
         <li><a href="https://medium.com/p/42ec3743f97a">Prepare for the Google Professional Cloud Security Engineer Exam — 2025+</a></li>
@@ -444,7 +443,7 @@
         <li><a href="https://medium.com/p/a653fbdfd4c4">Inferencing — Serve Llama 4 on A4 (B200 GPUs) using vLLM and GKE</a></li>
       </ul>
     </td>
-    <td width="420" valign="top">
+    <td width="500" valign="top">
       <ul>
         <li><a href="https://medium.com/p/b06be2e0c462">Part III — Deploy Gemma workloads on A3 Ultra with H200 GPUs on GKE : Inferencing</a></li>
         <li><a href="https://medium.com/p/cbd40c41dbd1">Part II— RoCEv2 VPC deployment on Google Cloud : (2) Steps and Choices?</a></li>
@@ -461,7 +460,9 @@
 
 ---
 
-## <a id="2024"></a>📅 2024 - Content ⬇️⬇️⬇️
+<a id="2024"></a>
+
+## 📅 2024 - Content ⬇️⬇️⬇️
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Cloud_logo.svg" width="24" /> Google Cloud Blog Site
 
@@ -470,7 +471,7 @@
     <tr>
       <th width="120">Date</th>
       <th width="200">Thumbnail</th>
-      <th width="520" align="left">Title &amp; Link</th>
+      <th width="680" align="left">Title &amp; Link</th>
     </tr>
   </thead>
   <tbody>
@@ -508,38 +509,38 @@
 
 <table>
   <tr>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=Seb5qF3IR9M"><img src="https://i.ytimg.com/vi/Seb5qF3IR9M/sddefault.jpg" width="100%" /></a><br />
       <a href="https://www.youtube.com/watch?v=Seb5qF3IR9M"><b>VPC migration tool demo</b></a>
     </td>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=SYDGjqZyk-M"><img src="https://i.ytimg.com/vi/SYDGjqZyk-M/maxresdefault.jpg" width="100%" /></a><br />
       <a href="https://www.youtube.com/watch?v=SYDGjqZyk-M"><b>Cloud NAT and NGFWs</b></a>
     </td>
   </tr>
   <tr>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=crpM1hXWaCA"><img src="https://img.youtube.com/vi/crpM1hXWaCA/maxresdefault.jpg" width="100%" /></a><br />
       <a href="https://www.youtube.com/watch?v=crpM1hXWaCA"><b>Vertex AI networking patterns</b></a>
     </td>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=3sZq3xpsDKA"><img src="https://img.youtube.com/vi/3sZq3xpsDKA/maxresdefault.jpg" width="100%" /></a><br />
       <a href="https://www.youtube.com/watch?v=3sZq3xpsDKA"><b>Service-Centric Cross-Cloud network</b></a>
     </td>
   </tr>
   <tr>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=OCqnf2E6zn0"><img src="https://img.youtube.com/vi/OCqnf2E6zn0/maxresdefault.jpg" width="100%" /></a><br />
       <a href="https://www.youtube.com/watch?v=OCqnf2E6zn0"><b>Cloud NGFW Enterprise Demo</b></a>
     </td>
-    <td width="420" align="center" valign="top">
+    <td width="500" align="center" valign="top">
       <a href="https://www.youtube.com/watch?v=R9kbyeRO0lE"><img src="https://img.youtube.com/vi/R9kbyeRO0lE/maxresdefault.jpg" width="100%" /></a><br />
       <a href="https://www.youtube.com/watch?v=R9kbyeRO0lE"><b>Application Awareness over Interconnect</b></a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://www.youtube.com/watch?v=Xe-IHdZc8A4"><img src="https://img.youtube.com/vi/Xe-IHdZc8A4/maxresdefault.jpg" width="420" /></a><br />
+      <a href="https://www.youtube.com/watch?v=Xe-IHdZc8A4"><img src="https://img.youtube.com/vi/Xe-IHdZc8A4/maxresdefault.jpg" width="50%" /></a><br />
       <a href="https://www.youtube.com/watch?v=Xe-IHdZc8A4"><b>Deploy NVIDIA NGC on Google Cloud</b></a>
     </td>
   </tr>
@@ -552,7 +553,7 @@
     <tr>
       <th width="120">Date</th>
       <th width="200">Thumbnail</th>
-      <th width="520" align="left">Lab Title</th>
+      <th width="680" align="left">Lab Title</th>
     </tr>
   </thead>
   <tbody>
@@ -589,9 +590,9 @@
 <table>
   <tbody>
     <tr>
-      <td width="220" align="center"><img src="https://cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-1a.svg" alt="ace" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Cross-Cloud Network Architecture Center</b>
+      <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-1a.svg" alt="ace" width="200" /></td>
+      <td width="780">
+        <h4>Cross-Cloud Network Architecture Center</h4>
         <ul>
           <li><a href="https://cloud.google.com/architecture/ccn-distributed-apps-design">Cross-Cloud Network for distributed applications</a></li>
           <li><a href="https://cloud.google.com/architecture/ccn-distributed-apps-design/connectivity">Network segmentation and connectivity</a></li>
@@ -601,9 +602,9 @@
       </td>
     </tr>
     <tr>
-      <td width="220" align="center"><img src="https://cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-vnp-vpn-flows.svg" alt="ccn vpn" width="200" /></td>
-      <td width="620" valign="middle">
-        <b>Cross-Cloud Network Architecture Center - Patterns</b>
+      <td width="220" align="center"><img src="https://docs.cloud.google.com/static/architecture/images/ccn-distributed-apps-design/ccn-vnp-vpn-flows.svg" alt="ccn vpn" width="200" /></td>
+      <td width="780">
+        <h4>Cross-Cloud Network Architecture Center - Patterns</h4>
         <ul>
           <li><a href="https://cloud.google.com/architecture/ccn-distributed-apps-design/ccn-vnp-vpn-ra?utm_campaign=63ecde108fddb000013f06c7&utm_content=6747502a5b3fd00001a0775e&utm_medium=smarpshare&utm_source=linkedin">Inter-VPC connectivity using VPC Network Peering</a></li>
         </ul>
@@ -616,7 +617,7 @@
 
 <table>
   <tr>
-    <td width="420" valign="top">
+    <td width="500" valign="top">
       <ul>
         <li><a href="https://medium.com/p/8452d34359c3">Google Cloud service centric Cross-Cloud Network — with demo</a></li>
         <li><a href="https://medium.com/p/8bea11c479e0">Access Anthropic Claude 3.5 Sonnet on Google Vertex AI via python SDK</a></li>
@@ -624,7 +625,7 @@
         <li><a href="https://medium.com/p/f10deb0d3611">Google Cloud NGFW — starter kit (Learn more with simple steps)</a></li>
       </ul>
     </td>
-    <td width="420" valign="top">
+    <td width="500" valign="top">
       <ul>
         <li><a href="https://medium.com/google-cloud/how-to-learn-networking-on-google-cloud-techventurers-guide-351a724c87e9">How to learn networking on Google Cloud — techventurers step by step guide</a></li>
         <li><a href="https://medium.com/p/3e02b2ea1944">Networking in Google Cloud — Things to check out to catch up -’24 edition</a></li>
