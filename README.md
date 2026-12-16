@@ -24,11 +24,22 @@
 I do and contribute to a lot of stuff so here is where you can see some of the stuff in one place.
 
 <div align="center">
-
-| ⚡ Quick Navigation |
-| :---: |
-| [**Recent 2026 Content**](#2026) &nbsp;•&nbsp; [**Jump to 2025 Content**](#2025) &nbsp;•&nbsp; [**Jump to 2024 Content**](#2024) |
-
+  <table>
+    <thead>
+      <tr>
+        <th align="center">⚡ Quick Navigation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">
+          <a href="#2026"><b>Recent 2026 Content</b></a> &nbsp;•&nbsp;
+          <a href="#2025"><b>Jump to 2025 Content</b></a> &nbsp;•&nbsp;
+          <a href="#2024"><b>Jump to 2024 Content</b></a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </div>
 
 ---
